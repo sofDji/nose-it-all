@@ -3,22 +3,85 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nose It All | Nose It All</title>
-<link rel="stylesheet" href="style.css">
+<title>Nose It All</title>
+<meta name="description" content="Three questions a day. 40 seconds each. No searching, just your gut.">
+<link rel="canonical" href="https://sofdji.github.io/nose-it-all/">
+<meta property="og:title" content="Nose It All">
+<meta property="og:description" content="Three questions a day. 40 seconds each. No searching, just your gut.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sofdji.github.io/nose-it-all/">
+<meta property="og:image" content="https://sofdji.github.io/nose-it-all/img/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffc933">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="stylesheet" href="site.css">
 </head>
 <body>
 <main>
-  <nav><a href="index.html">Nose It All</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="privacy-fr.html" hreflang="fr">Confidentialité</a></nav>
-  <h1>Nose It All</h1>
-  <p class="soft">Three questions a day. 40 seconds each. No searching, just your gut.</p>
-  <section>
-    <h2>The game</h2>
-    <p>Guess a number, see the real one, and find out how close your nose was. 1× is perfect. The further off you are, the longer the nose grows.</p>
-  </section>
-  <section>
-    <h2>Need help?</h2>
-    <p>Read the <a href="support.html">support page</a> or write to <a href="mailto:noseitall.app@gmail.com">noseitall.app@gmail.com</a>.</p>
-  </section>
+<section class="hero" id="top">
+  <nav>
+    <b>Nose It All</b>
+    <div>
+      <a class="opt" href="#scale" data-t="navHow">The score</a>
+      <a class="opt" href="#pro">Pro</a>
+      <button id="lang" type="button"></button>
+      <a class="small" href="#get" data-t="navGet">Get the app</a>
+    </div>
+  </nav>
+  <div class="ask" aria-live="polite">
+    <h1 id="q">How many bees weigh as much as a 4 kg cat?</h1>
+    <p id="hint">No searching. Slide the ruler and trust your nose.</p>
+  </div>
+  <div class="stage">
+    <svg id="face" aria-hidden="true"></svg>
+    <div class="said" id="said" hidden><b id="score"></b><span id="level"></span></div>
+  </div>
+  <div class="desk" id="desk">
+    <div class="num"><b id="num">?</b><span id="unit"></span></div>
+    <div class="rule" id="rule" role="slider" tabindex="0" aria-valuemin="1" aria-valuemax="1000000000"><svg id="ticks" aria-hidden="true"></svg></div>
+    <ol class="math" id="math"></ol>
+    <button class="btn" id="go" type="button"><span id="goText"></span><i><svg viewBox="0 0 24 24" fill="none" stroke="#0e0e0e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></button>
+  </div>
+</section>
+
+<section class="scale" id="scale">
+  <header><h2 data-t="scaleT">The further off, the longer the nose</h2><p data-t="scaleB">Your score is how many times off you are. At 2×, you guessed double or half the real number. A perfect nose is 1×.</p></header>
+  <div id="bands"></div>
+</section>
+
+<section class="day">
+  <header><h2 data-t="dayT">Two minutes, once a day</h2><p data-t="dayB">Three new questions every day, 40 seconds each. Then the math, the sources and one score to keep or share.</p></header>
+  <div class="shots" id="shots"></div>
+</section>
+
+<section class="topics">
+  <h2 data-t="topicsT">Everything has a number</h2>
+  <div class="tiles" id="tiles"></div>
+</section>
+
+<section class="pro" id="pro">
+  <img src="img/topics.svg" alt="" width="390" height="350">
+  <div><h2 data-t="proT">Twice the quizzes</h2><p class="say" id="say"></p><small data-t="proP">In the US, Pro is $19.99 a year or $2.99 a month. The daily game stays free.</small></div>
+</section>
+
+<section class="end" id="get">
+  <h2 data-t="endT">Got a nose for it?</h2>
+  <p data-t="endB">Free, with no ads and no account needed. For iPhone with iOS 16.4 or later, in 7 languages.</p>
+  <a class="btn" id="store"><span data-t="store">Coming soon to the App Store</span><i><svg viewBox="0 0 24 24" fill="none" stroke="#0e0e0e" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"/></svg></i></a>
+  <svg class="gang" id="gang" viewBox="0 0 1440 330" aria-hidden="true"></svg>
+</section>
 </main>
+<footer>
+  <b>Nose It All</b>
+  <a href="support.html" data-t="support">Support</a>
+  <a id="privacy" href="privacy.html" data-t="privacy">Privacy</a>
+  <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" data-t="terms">Terms</a>
+  <a href="mailto:noseitall.app@gmail.com">noseitall.app@gmail.com</a>
+</footer>
+<script src="texts.js"></script>
+<script src="site.js"></script>
 </body>
 </html>
